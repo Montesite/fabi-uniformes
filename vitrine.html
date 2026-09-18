@@ -148,15 +148,37 @@
     }
     .mobile-nav .mobile-wa:hover { background: #16a34a; color: #fff !important; }
 
-    /* ── VITRINE IFRAME ──────────────────────────── */
-    .vitrine-frame {
+    /* ── AVISO DE TAMANHO ─────────────────────────── */
+    .vitrine-notice {
       position: fixed;
       top: 80px;
       left: 0;
       right: 0;
+      z-index: 5;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: var(--teal-bg);
+      color: var(--primary-dark);
+      border-bottom: 1px solid var(--teal-light);
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 0 1rem;
+    }
+    .vitrine-notice i { color: var(--teal); }
+
+    /* ── VITRINE IFRAME ──────────────────────────── */
+    .vitrine-frame {
+      position: fixed;
+      top: 124px;
+      left: 0;
+      right: 0;
       bottom: 0;
       width: 100%;
-      height: calc(100vh - 80px);
+      height: calc(100vh - 124px);
       border: none;
       display: block;
     }
@@ -167,8 +189,19 @@
       .btn-nav-wa { display: none; }
       .menu-toggle { display: block; }
 
+      .vitrine-notice {
+        top: 80px;
+        font-size: 1rem;
+        font-weight: 600;
+        height: auto;
+        min-height: 44px;
+        padding: 0.5rem 1rem;
+        line-height: 1.3;
+      }
+
       .vitrine-frame {
-        height: calc(100vh - 130px) !important;
+        top: 118px;
+        height: calc(100vh - 168px) !important;
         bottom: 0 !important;
       }
     }
@@ -187,6 +220,7 @@
         <a href="index.html#sobre">Sobre</a>
         <a href="index.html#missao">Missão</a>
         <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#galeria">Galeria</a>
         <a href="vitrine.html" class="nav-active">Vitrine</a>
         <a href="index.html#depoimentos">Depoimentos</a>
         <a href="index.html#contato">Contato</a>
@@ -206,6 +240,7 @@
     <a href="index.html#sobre" onclick="closeMobileNav()">Sobre nós</a>
     <a href="index.html#missao" onclick="closeMobileNav()">Missão e valores</a>
     <a href="index.html#produtos" onclick="closeMobileNav()">Produtos</a>
+    <a href="index.html#galeria" onclick="closeMobileNav()">Galeria</a>
     <a href="vitrine.html" class="mobile-active" onclick="closeMobileNav()">Vitrine</a>
     <a href="index.html#depoimentos" onclick="closeMobileNav()">Depoimentos</a>
     <a href="index.html#contato" onclick="closeMobileNav()">Contato</a>
@@ -213,6 +248,12 @@
       <i class="fab fa-whatsapp"></i> Fale pelo WhatsApp
     </a>
   </nav>
+
+  <!-- ── AVISO DE TAMANHO ───────────────────────────── -->
+  <div class="vitrine-notice">
+    <i class="fas fa-ruler"></i>
+    Informe o tamanho desejado ao chamar no WhatsApp
+  </div>
 
   <!-- ── VITRINE IFRAME ─────────────────────────────── -->
   <iframe

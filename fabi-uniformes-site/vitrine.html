@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demonstração de Vitrine - Fabi Uniformes</title>
+  <meta name="description" content="Vitrine de produtos Fabi Uniformes – uniformes profissionais, escolares, pijamas e personalização. Navegue pelo catálogo completo.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.fabiuniformes.com.br/vitrine.html">
+  <meta property="og:title" content="Demonstração de Vitrine - Fabi Uniformes">
+  <meta property="og:description" content="Confira nossa vitrine de produtos: uniformes profissionais, escolares, pijamas e personalização.">
+  <meta property="og:image" content="./1780961414158_fabi_uniformes_perfil1.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.fabiuniformes.com.br/vitrine.html">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="shortcut icon" href="./favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #172a6b;
+      --primary-light: #2d52c4;
+      --teal: #0891b2;
+      --teal-bright: #06b6d4;
+      --teal-light: #cffafe;
+      --teal-bg: #ecfeff;
+      --pink: #db2777;
+      --pink-light: #fce7f3;
+      --green: #84cc16;
+      --white: #ffffff;
+      --transition: all 0.3s ease;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* ── HEADER ─────────────────────────────────── */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 10;
+      background: var(--primary-dark);
+      padding: 0 1.5rem;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.25);
+      height: 80px;
+      transition: var(--transition);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo-link img {
+      height: 48px;
+      width: auto;
+      border-radius: 8px;
+      display: block;
+    }
+
+    nav { display: flex; align-items: center; gap: 1.75rem; }
+
+    nav a {
+      color: rgba(255,255,255,0.82);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+    nav a:hover { color: var(--teal-bright); }
+    nav a.nav-active { color: var(--teal-bright); font-weight: 600; }
+
+    .btn-nav-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #22c55e;
+      color: #fff;
+      padding: 0.5rem 1.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .btn-nav-wa:hover { background: #16a34a; color: #fff; transform: translateY(-1px); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.25rem;
+    }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 80px; left: 0; right: 0;
+      background: var(--primary-dark);
+      padding: 1.25rem 1.5rem 1.75rem;
+      z-index: 998;
+      flex-direction: column;
+      gap: 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .mobile-nav.open { display: flex; }
+
+    .mobile-nav a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 0.975rem;
+      font-weight: 500;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      transition: color 0.2s;
+    }
+    .mobile-nav a:last-child { border-bottom: none; }
+    .mobile-nav a:hover { color: var(--teal-bright); }
+    .mobile-nav a.mobile-active { color: var(--teal-bright); font-weight: 600; }
+
+    .mobile-nav .mobile-wa {
+      margin-top: 1rem;
+      background: #22c55e;
+      color: #fff !important;
+      text-align: center;
+      border-radius: 50px;
+      padding: 0.875rem 1rem !important;
+      font-weight: 700;
+      border-bottom: none !important;
+    }
+    .mobile-nav .mobile-wa:hover { background: #16a34a; color: #fff !important; }
+
+    /* ── AVISO DE TAMANHO ─────────────────────────── */
+    .vitrine-notice {
+      position: fixed;
+      top: 80px;
+      left: 0;
+      right: 0;
+      z-index: 5;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: var(--teal-bg);
+      color: var(--primary-dark);
+      border-bottom: 1px solid var(--teal-light);
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-align: center;
+      padding: 0 1rem;
+    }
+    .vitrine-notice i { color: var(--teal); }
+
+    /* ── VITRINE IFRAME ──────────────────────────── */
+    .vitrine-frame {
+      position: fixed;
+      top: 118px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: calc(100vh - 118px);
+      border: none;
+      display: block;
+    }
+
+    /* ── MOBILE ADJUSTMENTS ──────────────────────── */
+    @media (max-width: 768px) {
+      nav { display: none; }
+      .btn-nav-wa { display: none; }
+      .menu-toggle { display: block; }
+
+      .vitrine-notice {
+        top: 80px;
+        font-size: 0.78rem;
+        height: auto;
+        min-height: 38px;
+        padding: 0.5rem 1rem;
+        line-height: 1.3;
+      }
+
+      .vitrine-frame {
+        top: 118px;
+        height: calc(100vh - 168px) !important;
+        bottom: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── HEADER ────────────────────────────────────── -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a class="logo-link" href="index.html" aria-label="Fabi Uniformes – página inicial">
+        <img src="./1780961414158_fabi_uniformes_perfil1.png" alt="Logo Fabi Uniformes">
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html#hero">Início</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#missao">Missão</a>
+        <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#galeria">Galeria</a>
+        <a href="vitrine.html" class="nav-active">Vitrine</a>
+        <a href="index.html#depoimentos">Depoimentos</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <a href="https://wa.me/5541987493396" class="btn-nav-wa" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i> Fale conosco
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fas fa-bars" id="menuIcon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navegação mobile">
+    <a href="index.html#hero" onclick="closeMobileNav()">Início</a>
+    <a href="index.html#sobre" onclick="closeMobileNav()">Sobre nós</a>
+    <a href="index.html#missao" onclick="closeMobileNav()">Missão e valores</a>
+    <a href="index.html#produtos" onclick="closeMobileNav()">Produtos</a>
+    <a href="index.html#galeria" onclick="closeMobileNav()">Galeria</a>
+    <a href="vitrine.html" class="mobile-active" onclick="closeMobileNav()">Vitrine</a>
+    <a href="index.html#depoimentos" onclick="closeMobileNav()">Depoimentos</a>
+    <a href="index.html#contato" onclick="closeMobileNav()">Contato</a>
+    <a href="https://wa.me/5541987493396" target="_blank" rel="noopener" class="mobile-wa">
+      <i class="fab fa-whatsapp"></i> Fale pelo WhatsApp
+    </a>
+  </nav>
+
+  <!-- ── AVISO DE TAMANHO ───────────────────────────── -->
+  <div class="vitrine-notice">
+    <i class="fas fa-ruler"></i>
+    Informe o tamanho desejado ao chamar no WhatsApp
+  </div>
+
+  <!-- ── VITRINE IFRAME ─────────────────────────────── -->
+  <iframe
+    class="vitrine-frame"
+    src="https://fablima.egestor.com.br/vitrine/"
+    title="Vitrine de produtos Fabi Uniformes"
+    allowfullscreen
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    aria-label="Catálogo virtual de produtos da Fabi Uniformes"
+  ></iframe>
+
+
+  <script>
+    // Mobile nav toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const menuIcon   = document.getElementById('menuIcon');
+    const mobileNav  = document.getElementById('mobileNav');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+      menuIcon.className = isOpen ? 'fas fa-times' : 'fas fa-bars';
+    });
+
+    function closeMobileNav() {
+      mobileNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuIcon.className = 'fas fa-bars';
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!mobileNav.contains(e.target) && !menuToggle.contains(e.target)) {
+        closeMobileNav();
+      }
+    });
+
+    // Header shadow on scroll (iframe won't trigger this, but keep for consistency)
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.style.boxShadow = window.scrollY > 60
+        ? '0 4px 30px rgba(0,0,0,0.35)'
+        : '0 2px 20px rgba(0,0,0,0.25)';
+    }, { passive: true });
+  </script>
+</body>
+</html>

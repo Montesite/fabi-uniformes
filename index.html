@@ -1585,8 +1585,8 @@
     }, { passive: true });
 
     // ── GALERIA DE TRABALHOS ──────────────────────────
-    const galleryPhotos = Array.from({ length: 59 }, (_, i) =>
-      `./fotos_fabi_uniforme/trabalho-${String(i + 1).padStart(2, '0')}.jpg`
+    const galleryPhotos = [1, 2, 10, 13, 20, 24, 25, 26, 28, 42, 47, 49, 52, 54, 56].map(n =>
+      `./fotos_fabi_uniforme/trabalho-${String(n).padStart(2, '0')}.jpg`
     );
 
     const galleryGrid   = document.getElementById('galleryGrid');
