@@ -1514,7 +1514,7 @@
   <div id="root"></div>
   <!-- Rodapé MonteSite - Atualização Automática -->
   <div id="montesite-footer-badge"></div>
-  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+  <script src="https://api.montesite.com.br/functions/v1/get-footer-iframe"></script>
 
   <script>
     // Mobile nav toggle
@@ -1586,8 +1586,8 @@
     }, { passive: true });
 
     // ── GALERIA DE TRABALHOS ──────────────────────────
-    const galleryPhotos = [1, 2, 10, 13, 20, 24, 25, 26, 28, 42, 47, 49, 52, 54, 56].map(n =>
-      `./fotos_fabi_uniforme/trabalho-${String(n).padStart(2, '0')}.jpg`
+    const galleryPhotos = Array.from({ length: 59 }, (_, i) =>
+      `./fotos_fabi_uniforme/trabalho-${String(i + 1).padStart(2, '0')}.jpg`
     );
 
     const galleryGrid   = document.getElementById('galleryGrid');
